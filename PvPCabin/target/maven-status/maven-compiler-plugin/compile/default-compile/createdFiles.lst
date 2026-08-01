@@ -1,0 +1,9 @@
+com\pvpcabin\PvPCabinCommand.class
+com\pvpcabin\SelectionManager.class
+com\pvpcabin\DuelManager$1.class
+com\pvpcabin\PvPCabinPlugin.class
+com\pvpcabin\BarrierManager.class
+com\pvpcabin\DuelManager.class
+com\pvpcabin\Cabin.class
+com\pvpcabin\PlayerListener.class
+com\pvpcabin\CabinManager.class

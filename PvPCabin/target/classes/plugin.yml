@@ -1,0 +1,14 @@
+name: PvPCabin
+version: 1.0.0
+main: com.pvpcabin.PvPCabinPlugin
+api-version: '1.21'
+description: PvP Booths plugin for 1v1 arenas
+commands:
+  pvpcabin:
+    description: Main PvP Cabin command
+    usage: /pvpcabin <wand|save|list|teleport|delete>
+    permission: pvpcabin.use
+permissions:
+  pvpcabin.use:
+    description: Allows using PvPCabin commands
+    default: op
